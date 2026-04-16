@@ -1,0 +1,19 @@
+Python is a high-level, interpreted programming language known for its simplicity and readability.
+It supports multiple programming paradigms including procedural, object-oriented, and functional programming.
+Python has a vast ecosystem of libraries and frameworks for data science, web development, and AI.
+
+LangChain is an open-source framework designed for building applications with large language models.
+It provides components for working with LLMs, chains for orchestrating multiple steps, and agents for dynamic tool use.
+LangChain integrates with many LLM providers and vector stores for building RAG applications.
+
+Retrieval-Augmented Generation (RAG) is a technique that enhances LLM responses with external knowledge.
+RAG combines a retriever component with a generative model to produce more accurate and contextual answers.
+This approach helps reduce hallucinations and provides up-to-date information to the language model.
+
+FastAPI is a modern, fast Python web framework for building REST APIs.
+It is built on top of Starlette for the web parts and Pydantic for the data parts.
+FastAPI is known for its high performance and automatic interactive documentation.
+
+Vector databases store data as mathematical embeddings in high-dimensional space.
+They enable semantic search by finding similar vectors based on cosine similarity or other metrics.
+Popular vector stores include FAISS, Pinecone, Weaviate, and Chroma.
