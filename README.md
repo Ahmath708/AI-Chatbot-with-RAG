@@ -1,13 +1,13 @@
 # AI Chatbot with RAG
 
-An intelligent chatbot built using Retrieval-Augmented Generation (RAG) with LangChain and FastAPI.
+An intelligent chatbot built using Retrieval-Augmented Generation (RAG) with LangChain.
 
 ## Project Structure
 
 ```
 .
 ├── config.py              # Configuration settings
-├── main.py                # FastAPI application
+├── main.py                # Main application
 ├── rag_pipeline.py        # RAG pipeline implementation
 ├── vector_store.py        # Vector store management
 ├── tool_orchestration.py # Tool orchestration for agents
